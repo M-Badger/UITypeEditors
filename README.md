@@ -46,7 +46,9 @@ The editor displays those controls in a checked list, restores previous selectio
 
 ## Screenshot
 
-A screenshot of the Visual Studio form designer with the control-selection dialog open will be added here.
+The UITypeEditors control-selection dialog running inside the Visual Studio Windows Forms designer.
+
+![UITypeEditors control-selection dialog](docs/images/control-editor.png)
 
 ## Getting started
 
