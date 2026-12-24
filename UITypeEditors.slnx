@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="UITypeEditors.Controls/UITypeEditors.Controls.csproj" />
+  <Project Path="UITypeEditors.Core/UITypeEditors.Core.csproj" />
+  <Project Path="UITypeEditors.Demo/UITypeEditors.Demo.csproj" />
+</Solution>
