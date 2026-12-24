@@ -147,4 +147,4 @@ The historical VB.NET implementation used a UITypeEditor helper attributed to Sa
 
 Copyright © 2026 Mike Conroy.
 
-This C# project is intended to be distributed under the **GNU General Public License, version 3 or later**. See [LICENSE](LICENSE) for the full terms. Ensure that the `LICENSE` file has been added before publishing the repository.
+This C# project is intended to be distributed under the **GNU General Public License, version 3 or later**. See [LICENSE](LICENSE) for the full terms.
